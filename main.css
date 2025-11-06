@@ -1,0 +1,233 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+}
+.header{
+    padding: 45px 0;
+    border-bottom:white ;
+}
+.header__list{
+    list-style: none;
+}
+.header__link{
+    text-decoration: none;
+    color: #363853;
+    font-family: "Rubik";
+    transition: 0.3s ease-in-out;
+}
+.bosh{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 70px;
+}
+.header__item{
+    display: flex;
+    gap: 30px;
+}
+.btn{
+    background-color: #FF7A50;
+    width: 120px;
+    height: 50px;
+    border-radius: 5px;
+    border: none;
+    color: white;
+    margin-bottom: 200px;
+}
+
+.div1{
+  font-family: "Rubik";  
+ margin-bottom: 200px;
+}
+
+
+.text{
+    font-family: "Rubik";
+font-weight: 500;
+font-size: 66px;
+line-height: 100%;
+letter-spacing: 0%;
+text-transform: capitalize;
+
+}
+
+.p{
+  font-family: "Rubik";   
+}
+.bt{
+    background-color: #FF7A50;
+    width: 120px;
+    height: 50px;
+    border-radius: 5px;
+    border: none;
+    color: white;
+    margin-top: 30px;
+}
+
+.style{
+    color: #FF7A50;
+}
+.color{
+    background-color: white;
+    color: #FF7A50;
+}
+
+.main{
+    display: flex;
+ align-items: center;
+ gap: 20px;
+}
+
+
+.div2{
+    width: 650px;
+    height: 600px;
+    margin-bottom:600px;
+}
+
+.div3{
+    font-family: "Rubik";  
+  width: 550px;
+  height: 156px; 
+}
+
+.ticket{
+    display: flex;
+    gap: 50px;
+
+}
+
+.header__link:hover{
+    color: #FF6838;
+}
+
+.tex{
+    font-family: "Rubik";
+font-weight: 500;
+font-size: 36px;
+text-align: center;
+line-height: 30px;
+letter-spacing: 0%;
+text-transform: capitalize;
+
+}
+
+.image__pizza{
+    padding: 30px;
+    display: flex;
+    gap: 10px;
+}
+
+.bon{
+      background-color: #FF7A50;
+    width: 120px;
+    height: 50px;
+    border-radius: 20px;
+    border: none;
+    color: white;
+  margin-top: 100px;
+}
+.pizza{
+    width: 361px;
+    height: 417px;
+    flex-wrap: wrap;
+    background-color: #FFFFFF;
+font-family: "Rubik";
+}
+
+.bk{
+    width: 100px;
+    height: 50px;
+    border-radius: 30px;
+    background-color: #FF6838;
+    border: none;
+margin-bottom: 100px;
+}
+
+.h3{
+    font-family: Rubik;
+font-weight: 400;
+font-size: 24px;
+line-height: 30px;
+letter-spacing: 0%;
+
+}
+.p{
+    display: flex;
+    gap: 10px;
+}
+
+
+.div4{
+        width: 650px;
+    height: 600px;
+    margin-top: 400px;
+}
+
+.div1{
+    margin-top: 200px;
+width: 616px;
+}
+
+.oranges{
+    width: 1170px;
+    height: 312px;
+    background-color: #FF6838;
+margin-bottom: 400px;
+border-radius: 20px;
+
+}
+
+.h1{
+    text-align: center;
+    color: white;
+    
+        font-family: "Rubik";
+font-size: 40px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+}
+.inp{
+    width: 838px;
+    height: 78px;
+    border-radius: 70px;
+    border: none;
+   
+}
+
+.input{
+     text-align: center;
+     padding: 30px;
+
+}
+
+.b{
+   background-color: #FF7A50;
+    width: 120px;
+    height: 50px;
+    border-radius: 20px;
+    border: none;
+    color: white;
+  margin-top: 100px;
+  border: none;  
+}
+
+.my__name{
+   
+    height: 78px;
+    
+}
+
+
+
+
+
+
+
+
